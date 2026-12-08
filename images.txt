@@ -1,1 +1,1 @@
-quay.io/minio/minio:latest
+quay.io/thanos/minio:latest
